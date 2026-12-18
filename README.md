@@ -43,3 +43,7 @@ While many of the smaller and less complex methods were easily transformed into 
 ```
 The deobfuscated codebase can be found in this repository under the name Zeus-deobfuscated.zip.
 ```
+
+## Map data
+
+Use [MapsDatEditor](https://github.com/adambraly/MapsDatEditor) to open [`Resources/maps.dat`](Resources/maps.dat), search for a map by name or ID, and edit its warps. Before editing, click **Verify Roundtrip** to check that the editor can read and write the file without changing its contents.
